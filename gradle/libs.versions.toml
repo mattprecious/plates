@@ -1,7 +1,7 @@
 [versions]
 accompanist = "0.36.0"
 android-gradle = "9.5.2"
-androidx-activity = "1.13.0"
+androidx-activity = "1.13.1"
 composeUi = "1.13.0"
 coroutines = "1.11.0"
 kotlin = "2.5.0"
